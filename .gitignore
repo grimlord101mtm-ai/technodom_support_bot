@@ -1,0 +1,57 @@
+# Конфиденциальные данные
+.env
+*.env
+secrets/
+keys/
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Логи
+*.log
+logs/
+interactions_log.csv
+interactions_log.jsonl
+
+# Кэш и временные файлы
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# Операционные системы
+*.bak
+*.swp
+*.tmp
+*~
+
+# Питон
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Исключения (разрешаем только необходимые файлы)
+!knowledge_base/main_kb.txt
+!requirements.txt

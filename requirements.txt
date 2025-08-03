@@ -1,0 +1,4 @@
+echo "python-telegram-bot==20.3" > requirements.txt
+echo "gigachat==0.1.9" >> requirements.txt
+echo "python-dotenv==1.0.0" >> requirements.txt
+echo "aiosqlite==0.19.0" >> requirements.txt
